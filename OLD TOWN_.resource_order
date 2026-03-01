@@ -1,0 +1,26 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Object","order":1,"path":"folders/Object.yy",},
+    {"name":"TileS","order":3,"path":"folders/TileS.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Font1","order":4,"path":"fonts/Font1/Font1.yy",},
+    {"name":"obj_attack","order":3,"path":"objects/obj_attack/obj_attack.yy",},
+    {"name":"obj_dialog","order":6,"path":"objects/obj_dialog/obj_dialog.yy",},
+    {"name":"obj_enemy_parent","order":1,"path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},
+    {"name":"obj_enemy1","order":2,"path":"objects/obj_enemy1/obj_enemy1.yy",},
+    {"name":"obj_enemy2","order":4,"path":"objects/obj_enemy2/obj_enemy2.yy",},
+    {"name":"obj_npc_parent","order":7,"path":"objects/obj_npc_parent/obj_npc_parent.yy",},
+    {"name":"obj_npc1","order":8,"path":"objects/obj_npc1/obj_npc1.yy",},
+    {"name":"Room1","order":2,"path":"rooms/Room1/Room1.yy",},
+    {"name":"Dialogue","order":5,"path":"scripts/Dialogue/Dialogue.yy",},
+    {"name":"sLava","order":2,"path":"sprites/sLava/sLava.yy",},
+    {"name":"spr_box","order":5,"path":"sprites/spr_box/spr_box.yy",},
+    {"name":"Sprite4","order":3,"path":"sprites/Sprite4/Sprite4.yy",},
+    {"name":"Sprite5","order":4,"path":"sprites/Sprite5/Sprite5.yy",},
+    {"name":"Sprite7","order":5,"path":"sprites/Sprite7/Sprite7.yy",},
+    {"name":"Sprite8","order":6,"path":"sprites/Sprite8/Sprite8.yy",},
+    {"name":"Sprite9","order":9,"path":"sprites/Sprite9/Sprite9.yy",},
+    {"name":"sTiles","order":1,"path":"sprites/sTiles/sTiles.yy",},
+  ],
+}
